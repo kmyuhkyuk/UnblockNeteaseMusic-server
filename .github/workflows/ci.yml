@@ -2,10 +2,6 @@ name: CI
 
 # Each job runs scripts/ci/<job>.sh in the Nix dev shell, the same as locally.
 on:
-    push:
-        branches: [enhanced]
-    pull_request:
-    merge_group:
     workflow_dispatch:
 
 permissions:

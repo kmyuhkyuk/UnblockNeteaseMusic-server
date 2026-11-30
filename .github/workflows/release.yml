@@ -12,10 +12,6 @@ name: Release
 # Manual run: rehearse. It builds every executable and publishes nothing. To redo a failed tag
 # run, re-run it; a draft that exists must be deleted first.
 on:
-    push:
-        tags: ['v[0-9]*']
-    release:
-        types: [published]
     workflow_dispatch:
 
 permissions:

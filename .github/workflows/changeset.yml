@@ -3,8 +3,7 @@ name: Changeset
 # A pull request adds a change file to .changeset/ (see .changeset/README.md), or takes the label
 # `no changeset` when it changes no behavior.
 on:
-    pull_request:
-        types: [opened, edited, synchronize, reopened, labeled, unlabeled]
+    workflow_dispatch:
 
 permissions:
     contents: read

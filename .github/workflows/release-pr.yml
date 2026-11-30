@@ -16,9 +16,6 @@ on:
             version:
                 description: 'Version instead of the one the change files give (0.29.0); empty for theirs'
                 default: ''
-    push:
-        branches: [enhanced]
-        paths: [CHANGELOG.md, .github/workflows/release-pr.yml]
 
 permissions:
     contents: read

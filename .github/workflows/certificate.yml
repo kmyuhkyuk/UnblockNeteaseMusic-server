@@ -4,8 +4,6 @@ name: Certificate
 # workflow signs a new one with the root CA and opens the pull request `release/certificate`. The
 # CA key is the secret CA_KEY of the environment `certificate`, which keeps it to `enhanced`.
 on:
-    schedule:
-        - cron: '17 3 * * 1'
     workflow_dispatch:
 
 permissions:
