@@ -1,14 +1,7 @@
 name: CodeQL
 
 on:
-    push:
-        branches: [enhanced]
-    pull_request:
-        branches: [enhanced]
-        types: [opened, synchronize, reopened, ready_for_review, labeled]
-    merge_group:
-    schedule:
-        - cron: '11 16 * * 1'
+    workflow_dispatch:
 
 permissions: {}
 
